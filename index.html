@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ellie Stites — Art</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #fafaf8;
+      --text: #1a1a1a;
+      --muted: #888;
+      --border: #e0e0e0;
+      --accent: #2a2a2a;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Georgia', serif;
+      min-height: 100vh;
+    }
+
+    /* ── Header ── */
+    header {
+      padding: 3rem 2rem 2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: normal;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    header p {
+      margin-top: 0.5rem;
+      color: var(--muted);
+      font-size: 0.9rem;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── Gallery Grid ── */
+    main {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .artwork {
+      background: #fff;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      transition: box-shadow 0.2s ease;
+    }
+
+    .artwork:hover {
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .artwork img {
+      width: 100%;
+      height: 320px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .artwork .caption {
+      padding: 0.9rem 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    .artwork .caption .title {
+      font-size: 0.95rem;
+      font-style: italic;
+    }
+
+    .artwork .caption .medium {
+      margin-top: 0.2rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-family: 'Helvetica Neue', sans-serif;
+      letter-spacing: 0.03em;
+    }
+
+    /* ── Coming Soon Placeholder ── */
+    .coming-soon {
+      grid-column: 1 / -1;
+      text-align: center;
+      padding: 5rem 2rem;
+      color: var(--muted);
+    }
+
+    .coming-soon p {
+      font-size: 1.1rem;
+      font-style: italic;
+    }
+
+    .coming-soon span {
+      display: block;
+      margin-top: 0.5rem;
+      font-size: 0.85rem;
+      font-family: 'Helvetica Neue', sans-serif;
+      letter-spacing: 0.05em;
+    }
+
+    /* ── Footer ── */
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+      font-family: 'Helvetica Neue', sans-serif;
+      letter-spacing: 0.05em;
+      border-top: 1px solid var(--border);
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.4rem; }
+      .gallery { grid-template-columns: 1fr; }
+      .artwork img { height: 260px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ellie Stites</h1>
+    <p>Original Drawings &amp; Paintings</p>
+  </header>
+
+  <main>
+    <div class="gallery">
+
+      <!-- ════════════════════════════════════════════
+           TO ADD A PAINTING:
+           Copy one <div class="artwork"> block below,
+           replace "images/your-file.jpg" with the image path,
+           and update the title and medium.
+           ════════════════════════════════════════════ -->
+
+      <!-- Example artwork block (uncomment and fill in when ready):
+
+      <div class="artwork">
+        <img src="images/painting1.jpg" alt="Untitled">
+        <div class="caption">
+          <div class="title">Untitled</div>
+          <div class="medium">Watercolor on paper</div>
+        </div>
+      </div>
+
+      -->
+
+      <div class="coming-soon">
+        <p>Artwork coming soon.</p>
+        <span>Check back shortly — new work on the way.</span>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    &copy; 2026 Ellie Stites &nbsp;&middot;&nbsp; All rights reserved
+  </footer>
+
+</body>
+</html>
